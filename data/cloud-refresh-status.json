@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T20:53:31.163Z",
+  "generatedAt": "2026-11-28T21:29:30.187Z",
   "status": "degraded",
   "steps": [
     {
       "id": "sports",
-      "status": "failed",
-      "error": "All sports sources failed: Incomplete response from https://trade.500.com/jczq/"
+      "status": "degraded",
+      "sourceStatus": {
+        "status": "partial",
+        "jingcai": {
+          "status": "ok",
+          "error": null
+        },
+        "sfc": {
+          "status": "failed",
+          "error": "Invalid SFC fixture 8"
+        },
+        "markets": {
+          "jingcai": {
+            "status": "ok",
+            "error": null
+          },
+          "sfc": {
+            "status": "failed",
+            "error": "Invalid SFC fixture 8"
+          }
+        }
+      },
+      "sourceErrors": {
+        "jingcai": null,
+        "sfc": "Invalid SFC fixture 8"
+      },
+      "jingcaiCount": 29,
+      "sfcCount": 0
     },
     {
       "id": "numbers",
