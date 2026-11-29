@@ -2,54 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-11-29T21:16:26.141Z",
-  "displayTime": "2026/11/30 05:16:26",
-  "jingcaiCount": 7,
+  "syncedAt": "2026-11-29T21:31:56.356Z",
+  "displayTime": "2026/11/30 05:31:56",
+  "jingcaiCount": 6,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1362555",
-      "matchNum": "周日023",
-      "matchDate": "2026-11-30",
-      "kickoffTime": "05:30",
-      "kickoffAt": "2026-11-29T21:30:00.000Z",
-      "league": "巴甲",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "科林蒂安",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "格雷米奥",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 5.6,
-          "1": 3.9,
-          "3": 1.42
-        },
-        "RQSPF": {
-          "0": 2.34,
-          "1": 3.05,
-          "3": 2.6,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1414329",
       "matchNum": "周一001",
