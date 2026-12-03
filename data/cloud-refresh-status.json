@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T12:12:36.925Z",
+  "generatedAt": "2026-12-03T12:46:23.948Z",
   "status": "degraded",
   "steps": [
     {
       "id": "sports",
-      "status": "failed",
-      "error": "All sports sources failed: Incomplete fixture identity"
+      "status": "degraded",
+      "sourceStatus": {
+        "status": "partial",
+        "jingcai": {
+          "status": "ok",
+          "error": null
+        },
+        "sfc": {
+          "status": "failed",
+          "error": "Invalid SFC fixture 2"
+        },
+        "markets": {
+          "jingcai": {
+            "status": "ok",
+            "error": null
+          },
+          "sfc": {
+            "status": "failed",
+            "error": "Invalid SFC fixture 2"
+          }
+        }
+      },
+      "sourceErrors": {
+        "jingcai": null,
+        "sfc": "Invalid SFC fixture 2"
+      },
+      "jingcaiCount": 13,
+      "sfcCount": 0
     },
     {
       "id": "numbers",
@@ -17,7 +43,7 @@
           "status": "ok"
         },
         "dlt": {
-          "draws": 589,
+          "draws": 590,
           "status": "degraded"
         }
       }
