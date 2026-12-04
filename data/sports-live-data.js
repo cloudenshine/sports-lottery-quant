@@ -2,226 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-04T08:45:59.749Z",
-  "displayTime": "2026/12/4 16:45:59",
-  "jingcaiCount": 41,
+  "syncedAt": "2026-12-04T19:19:33.765Z",
+  "displayTime": "2026/12/5 03:19:33",
+  "jingcaiCount": 36,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1419472",
-      "matchNum": "周五001",
-      "matchDate": "2026-12-04",
-      "kickoffTime": "17:30",
-      "kickoffAt": "2026-12-04T09:30:00.000Z",
-      "league": "日职",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "东京FC",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "川崎前锋",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 4.6,
-          "1": 4.3,
-          "3": 1.45
-        },
-        "RQSPF": {
-          "0": 2.25,
-          "1": 3.2,
-          "3": 2.62,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1431223",
-      "matchNum": "周五002",
-      "matchDate": "2026-12-05",
-      "kickoffTime": "01:30",
-      "kickoffAt": "2026-12-04T17:30:00.000Z",
-      "league": "德乙",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "比勒费",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "德累斯顿",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 4.05,
-          "1": 3.45,
-          "3": 1.66
-        },
-        "RQSPF": {
-          "0": 1.9,
-          "1": 3.2,
-          "3": 3.35,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1364367",
-      "matchNum": "周五003",
-      "matchDate": "2026-12-05",
-      "kickoffTime": "02:00",
-      "kickoffAt": "2026-12-04T18:00:00.000Z",
-      "league": "挪超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "莫尔德",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "维京",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 1.56,
-          "1": 4.8,
-          "3": 3.45
-        },
-        "RQSPF": {
-          "0": 2.7,
-          "1": 3.62,
-          "3": 2.03,
-          "handicap": 1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1416098",
-      "matchNum": "周五004",
-      "matchDate": "2026-12-05",
-      "kickoffTime": "03:00",
-      "kickoffAt": "2026-12-04T19:00:00.000Z",
-      "league": "荷甲",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "特尔斯达",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "格罗宁根",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 1.82,
-          "1": 3.8,
-          "3": 3.06
-        },
-        "RQSPF": {
-          "0": 3.45,
-          "1": 3.6,
-          "3": 1.75,
-          "handicap": 1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1416184",
-      "matchNum": "周五005",
-      "matchDate": "2026-12-05",
-      "kickoffTime": "03:00",
-      "kickoffAt": "2026-12-04T19:00:00.000Z",
-      "league": "荷乙",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "奥斯",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "阿尔梅勒",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 1.39,
-          "1": 4.55,
-          "3": 5
-        },
-        "RQSPF": {
-          "0": 2.28,
-          "1": 3.47,
-          "3": 2.43,
-          "handicap": 1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1428695",
       "matchNum": "周五006",
@@ -281,14 +66,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.46,
+          "0": 1.45,
           "1": 4,
-          "3": 4.88
+          "3": 5
         },
         "RQSPF": {
-          "0": 2.62,
-          "1": 3.24,
-          "3": 2.23,
+          "0": 2.65,
+          "1": 3.08,
+          "3": 2.29,
           "handicap": 1
         }
       },
@@ -324,14 +109,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.23,
+          "0": 1.22,
           "1": 5.6,
-          "3": 6.75
+          "3": 7.1
         },
         "RQSPF": {
-          "0": 1.82,
-          "1": 3.72,
-          "3": 3.11,
+          "0": 1.8,
+          "1": 3.67,
+          "3": 3.21,
           "handicap": 1
         }
       },
@@ -367,14 +152,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.22,
-          "1": 2.95,
-          "3": 2.86
+          "0": 2.25,
+          "1": 2.75,
+          "3": 3.02
         },
         "RQSPF": {
-          "0": 4.95,
-          "1": 3.75,
-          "3": 1.49,
+          "0": 5.25,
+          "1": 3.8,
+          "3": 1.46,
           "handicap": 1
         }
       },
@@ -410,14 +195,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 4.15,
-          "1": 3,
-          "3": 1.77
+          "0": 4.25,
+          "1": 2.82,
+          "3": 1.82
         },
         "RQSPF": {
-          "0": 1.8,
+          "0": 1.74,
           "1": 3.15,
-          "3": 3.75,
+          "3": 4.05,
           "handicap": -1
         }
       },
@@ -626,12 +411,12 @@ window.SPORTS_LIVE = {
       "odds": {
         "SPF": {
           "0": 2.55,
-          "1": 3.35,
-          "3": 2.23
+          "1": 3.45,
+          "3": 2.19
         },
         "RQSPF": {
-          "0": 1.47,
-          "1": 4.2,
+          "0": 1.49,
+          "1": 4.02,
           "3": 4.55,
           "handicap": -1
         }
@@ -840,14 +625,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.41,
-          "1": 3.77,
-          "3": 1.72
+          "0": 3.5,
+          "1": 3.87,
+          "3": 1.68
         },
         "RQSPF": {
-          "0": 1.81,
-          "1": 3.86,
-          "3": 3.05,
+          "0": 1.86,
+          "1": 3.73,
+          "3": 3,
           "handicap": -1
         }
       },
@@ -883,14 +668,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.38,
-          "1": 4.85,
-          "3": 4.8
+          "0": 1.36,
+          "1": 4.9,
+          "3": 5
         },
         "RQSPF": {
-          "0": 2.03,
+          "0": 1.99,
           "1": 4,
-          "3": 2.52,
+          "3": 2.59,
           "handicap": 1
         }
       },
@@ -1768,7 +1553,7 @@ window.SPORTS_LIVE = {
     },
     "sfc": {
       "status": "failed",
-      "error": "Invalid SFC fixture 2"
+      "error": "Invalid SFC fixture 1"
     },
     "markets": {
       "jingcai": {
@@ -1777,12 +1562,12 @@ window.SPORTS_LIVE = {
       },
       "sfc": {
         "status": "failed",
-        "error": "Invalid SFC fixture 2"
+        "error": "Invalid SFC fixture 1"
       }
     }
   },
   "sourceErrors": {
     "jingcai": null,
-    "sfc": "Invalid SFC fixture 2"
+    "sfc": "Invalid SFC fixture 1"
   }
 };
