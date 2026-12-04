@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T16:13:34.004Z",
+  "generatedAt": "2026-12-04T08:45:59.749Z",
   "status": "degraded",
   "steps": [
     {
@@ -31,7 +31,7 @@
         "jingcai": null,
         "sfc": "Invalid SFC fixture 2"
       },
-      "jingcaiCount": 13,
+      "jingcaiCount": 41,
       "sfcCount": 0
     },
     {
