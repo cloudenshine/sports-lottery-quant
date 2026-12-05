@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T10:59:55.486Z",
+  "generatedAt": "2026-12-05T21:15:58.605Z",
   "status": "degraded",
   "steps": [
     {
@@ -31,7 +31,7 @@
         "jingcai": null,
         "sfc": "Invalid SFC fixture 8"
       },
-      "jingcaiCount": 46,
+      "jingcaiCount": 27,
       "sfcCount": 0
     },
     {
@@ -43,7 +43,7 @@
           "status": "ok"
         },
         "dlt": {
-          "draws": 590,
+          "draws": 591,
           "status": "degraded"
         }
       }
