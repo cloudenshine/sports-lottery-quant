@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:19:33.765Z",
+  "generatedAt": "2026-12-05T10:59:55.486Z",
   "status": "degraded",
   "steps": [
     {
@@ -14,7 +14,7 @@
         },
         "sfc": {
           "status": "failed",
-          "error": "Invalid SFC fixture 1"
+          "error": "Invalid SFC fixture 8"
         },
         "markets": {
           "jingcai": {
@@ -23,15 +23,15 @@
           },
           "sfc": {
             "status": "failed",
-            "error": "Invalid SFC fixture 1"
+            "error": "Invalid SFC fixture 8"
           }
         }
       },
       "sourceErrors": {
         "jingcai": null,
-        "sfc": "Invalid SFC fixture 1"
+        "sfc": "Invalid SFC fixture 8"
       },
-      "jingcaiCount": 36,
+      "jingcaiCount": 46,
       "sfcCount": 0
     },
     {
