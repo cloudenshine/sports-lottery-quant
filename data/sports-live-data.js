@@ -2,97 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-13T02:09:21.484Z",
-  "displayTime": "2026/12/13 10:09:21",
-  "jingcaiCount": 25,
+  "syncedAt": "2026-12-13T05:12:02.856Z",
+  "displayTime": "2026/12/13 13:12:02",
+  "jingcaiCount": 23,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1419366",
-      "matchNum": "周日001",
-      "matchDate": "2026-12-13",
-      "kickoffTime": "13:00",
-      "kickoffAt": "2026-12-13T05:00:00.000Z",
-      "league": "日职",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "广岛三箭",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "鹿岛鹿角",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 3.05,
-          "1": 3.5,
-          "3": 1.9
-        },
-        "RQSPF": {
-          "0": 1.66,
-          "1": 3.7,
-          "3": 3.75,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1419587",
-      "matchNum": "周日002",
-      "matchDate": "2026-12-13",
-      "kickoffTime": "13:00",
-      "kickoffAt": "2026-12-13T05:00:00.000Z",
-      "league": "日乙",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "磐田喜悦",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "新潟天鹅",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 3.55,
-          "1": 3.28,
-          "3": 1.81
-        },
-        "RQSPF": {
-          "0": 1.74,
-          "1": 3.45,
-          "3": 3.64,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1419369",
       "matchNum": "周日003",
@@ -115,14 +29,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.53,
-          "1": 3.5,
-          "3": 2.18
+          "0": 2.83,
+          "1": 3.28,
+          "3": 2.08
         },
         "RQSPF": {
-          "0": 1.49,
-          "1": 4.1,
-          "3": 4.5,
+          "0": 1.55,
+          "1": 3.75,
+          "3": 4.4,
           "handicap": -1
         }
       },
@@ -158,14 +72,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.65,
-          "1": 3.7,
-          "3": 1.68
+          "0": 3.8,
+          "1": 3.43,
+          "3": 1.71
         },
         "RQSPF": {
           "0": 1.86,
-          "1": 3.65,
-          "3": 3.05,
+          "1": 3.4,
+          "3": 3.25,
           "handicap": -1
         }
       },
@@ -287,14 +201,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.8,
+          "0": 1.76,
           "1": 3.8,
-          "3": 3.12
+          "3": 3.25
         },
         "RQSPF": {
-          "0": 3.35,
-          "1": 3.8,
-          "3": 1.73,
+          "0": 3.22,
+          "1": 3.7,
+          "3": 1.79,
           "handicap": 1
         }
       },
@@ -335,9 +249,9 @@ window.SPORTS_LIVE = {
           "3": 1.43
         },
         "RQSPF": {
-          "0": 2.33,
-          "1": 3.3,
-          "3": 2.46,
+          "0": 2.3,
+          "1": 3.12,
+          "3": 2.6,
           "handicap": -1
         }
       },
@@ -378,9 +292,9 @@ window.SPORTS_LIVE = {
           "3": 3.5
         },
         "RQSPF": {
-          "0": 4.5,
-          "1": 3.35,
-          "3": 1.62,
+          "0": 4.36,
+          "1": 3.37,
+          "3": 1.63,
           "handicap": 1
         }
       },
@@ -459,14 +373,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.48,
-          "1": 3.38,
-          "3": 2.27
+          "0": 2.45,
+          "1": 3.29,
+          "3": 2.34
         },
         "RQSPF": {
-          "0": 1.45,
-          "1": 4.1,
-          "3": 4.85,
+          "0": 1.43,
+          "1": 4.16,
+          "3": 5,
           "handicap": -1
         }
       },
@@ -588,14 +502,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.13,
-          "1": 3.65,
-          "3": 2.53
+          "0": 2.21,
+          "1": 3.55,
+          "3": 2.47
         },
         "RQSPF": {
-          "0": 4.3,
-          "1": 4.1,
-          "3": 1.51,
+          "0": 4.6,
+          "1": 4.15,
+          "3": 1.47,
           "handicap": 1
         }
       },
@@ -636,9 +550,9 @@ window.SPORTS_LIVE = {
           "3": 3.55
         },
         "RQSPF": {
-          "0": 3.25,
-          "1": 3.6,
-          "3": 1.81,
+          "0": 3.35,
+          "1": 3.4,
+          "3": 1.83,
           "handicap": 1
         }
       },
@@ -674,14 +588,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.59,
+          "0": 1.63,
           "1": 4.15,
-          "3": 3.71
+          "3": 3.51
         },
         "RQSPF": {
-          "0": 2.61,
-          "1": 3.9,
-          "3": 2,
+          "0": 2.64,
+          "1": 4,
+          "3": 1.96,
           "handicap": 1
         }
       },
@@ -760,14 +674,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.02,
+          "0": 1.97,
           "1": 3.5,
-          "3": 2.8
+          "3": 2.89
         },
         "RQSPF": {
-          "0": 3.95,
+          "0": 3.87,
           "1": 3.9,
-          "3": 1.59,
+          "3": 1.6,
           "handicap": 1
         }
       },
@@ -803,14 +717,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.9,
-          "1": 3.25,
-          "3": 2.06
+          "0": 2.85,
+          "1": 3.2,
+          "3": 2.1
         },
         "RQSPF": {
-          "0": 1.56,
-          "1": 3.75,
-          "3": 4.35,
+          "0": 1.52,
+          "1": 3.8,
+          "3": 4.6,
           "handicap": -1
         }
       },
