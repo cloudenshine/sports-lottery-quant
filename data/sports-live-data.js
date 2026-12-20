@@ -2,97 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-20T15:44:57.882Z",
-  "displayTime": "2026/12/20 23:44:57",
-  "jingcaiCount": 9,
+  "syncedAt": "2026-12-20T17:43:06.090Z",
+  "displayTime": "2026/12/21 01:43:06",
+  "jingcaiCount": 7,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1420523",
-      "matchNum": "周日012",
-      "matchDate": "2026-12-21",
-      "kickoffTime": "00:30",
-      "kickoffAt": "2026-12-20T16:30:00.000Z",
-      "league": "英超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "阿森纳",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "曼联",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 7.5,
-          "1": 5,
-          "3": 1.24
-        },
-        "RQSPF": {
-          "0": 3.15,
-          "1": 3.43,
-          "3": 1.89,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1428549",
-      "matchNum": "周日013",
-      "matchDate": "2026-12-21",
-      "kickoffTime": "00:30",
-      "kickoffAt": "2026-12-20T16:30:00.000Z",
-      "league": "德甲",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "柏林联合",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "霍芬海姆",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 1.62,
-          "1": 4,
-          "3": 3.68
-        },
-        "RQSPF": {
-          "0": 2.84,
-          "1": 3.65,
-          "3": 1.95,
-          "handicap": 1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1428551",
       "matchNum": "周日014",
