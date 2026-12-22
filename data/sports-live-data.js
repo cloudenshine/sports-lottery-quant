@@ -2,54 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-22T19:53:51.390Z",
-  "displayTime": "2026/12/23 03:53:51",
-  "jingcaiCount": 2,
+  "syncedAt": "2026-12-22T20:08:11.504Z",
+  "displayTime": "2026/12/23 04:08:11",
+  "jingcaiCount": 1,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1499530",
-      "matchNum": "周二002",
-      "matchDate": "2026-12-23",
-      "kickoffTime": "04:00",
-      "kickoffAt": "2026-12-22T20:00:00.000Z",
-      "league": "意超杯",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "国际米兰",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "拉齐奥",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 4,
-          "1": 3.4,
-          "3": 1.68
-        },
-        "RQSPF": {
-          "0": 1.87,
-          "1": 3.54,
-          "3": 3.1,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1438262",
       "matchNum": "周二003",
