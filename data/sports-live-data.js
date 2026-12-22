@@ -2,8 +2,8 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-22T09:20:16.841Z",
-  "displayTime": "2026/12/22 17:20:16",
+  "syncedAt": "2026-12-22T17:37:59.853Z",
+  "displayTime": "2026/12/23 01:37:59",
   "jingcaiCount": 3,
   "sfcCount": 0,
   "jingcai": [
@@ -29,14 +29,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 7.5,
-          "1": 4.45,
-          "3": 1.28
+          "0": 7.25,
+          "1": 4.1,
+          "3": 1.32
         },
         "RQSPF": {
-          "0": 2.95,
+          "0": 2.75,
           "1": 3,
-          "3": 2.14,
+          "3": 2.26,
           "handicap": -1
         }
       },
@@ -72,13 +72,13 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.75,
-          "1": 3.52,
-          "3": 1.7
+          "0": 4,
+          "1": 3.4,
+          "3": 1.68
         },
         "RQSPF": {
           "0": 1.87,
-          "1": 3.55,
+          "1": 3.54,
           "3": 3.1,
           "handicap": -1
         }
@@ -116,8 +116,8 @@ window.SPORTS_LIVE = {
       "odds": {
         "RQSPF": {
           "0": 2.6,
-          "1": 3.6,
-          "3": 2.1,
+          "1": 3.5,
+          "3": 2.13,
           "handicap": -2
         }
       },
