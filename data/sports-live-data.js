@@ -2,8 +2,8 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-24T19:30:14.687Z",
-  "displayTime": "2026/12/25 03:30:14",
+  "syncedAt": "2026-12-24T19:44:59.686Z",
+  "displayTime": "2026/12/25 03:44:59",
   "jingcaiCount": 6,
   "sfcCount": 0,
   "jingcai": [
