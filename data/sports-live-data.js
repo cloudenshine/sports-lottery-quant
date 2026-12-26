@@ -2,54 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-26T16:33:28.678Z",
-  "displayTime": "2026/12/27 00:33:28",
-  "jingcaiCount": 12,
+  "syncedAt": "2026-12-26T18:02:27.937Z",
+  "displayTime": "2026/12/27 02:02:27",
+  "jingcaiCount": 11,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1420576",
-      "matchNum": "周六016",
-      "matchDate": "2026-12-27",
-      "kickoffTime": "01:30",
-      "kickoffAt": "2026-12-26T17:30:00.000Z",
-      "league": "英超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "赫尔城",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "利物浦",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 1.33,
-          "1": 4.5,
-          "3": 6.05
-        },
-        "RQSPF": {
-          "0": 2.14,
-          "1": 3.31,
-          "3": 2.7,
-          "handicap": 1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1420586",
       "matchNum": "周六017",
