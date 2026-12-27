@@ -2,140 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-27T09:10:30.056Z",
-  "displayTime": "2026/12/27 17:10:30",
-  "jingcaiCount": 8,
+  "syncedAt": "2026-12-27T17:02:46.376Z",
+  "displayTime": "2026/12/28 01:02:46",
+  "jingcaiCount": 5,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1420563",
-      "matchNum": "周日003",
-      "matchDate": "2026-12-27",
-      "kickoffTime": "22:00",
-      "kickoffAt": "2026-12-27T14:00:00.000Z",
-      "league": "英超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "考文垂",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "切尔西",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 1.46,
-          "1": 3.85,
-          "3": 5.15
-        },
-        "RQSPF": {
-          "0": 2.63,
-          "1": 3.1,
-          "3": 2.29,
-          "handicap": 1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1438276",
-      "matchNum": "周日004",
-      "matchDate": "2026-12-27",
-      "kickoffTime": "23:30",
-      "kickoffAt": "2026-12-27T15:30:00.000Z",
-      "league": "葡超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "圣克拉拉",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "阿马多拉",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 4.35,
-          "1": 2.9,
-          "3": 1.77
-        },
-        "RQSPF": {
-          "0": 1.78,
-          "1": 3.02,
-          "3": 4.05,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1420583",
-      "matchNum": "周日005",
-      "matchDate": "2026-12-28",
-      "kickoffTime": "00:30",
-      "kickoffAt": "2026-12-27T16:30:00.000Z",
-      "league": "英超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "曼联",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "诺丁汉",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 3.22,
-          "1": 3.4,
-          "3": 1.87
-        },
-        "RQSPF": {
-          "0": 1.7,
-          "1": 3.56,
-          "3": 3.7,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1420567",
       "matchNum": "周日006",
@@ -158,14 +29,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.21,
-          "1": 5.2,
+          "0": 1.24,
+          "1": 4.7,
           "3": 8.3
         },
         "RQSPF": {
-          "0": 2.01,
-          "1": 2.99,
-          "3": 3.25,
+          "0": 2.07,
+          "1": 2.95,
+          "3": 3.15,
           "handicap": 1
         }
       },
@@ -287,8 +158,8 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.55,
-          "1": 3.02,
+          "0": 3.65,
+          "1": 2.95,
           "3": 1.9
         },
         "RQSPF": {
