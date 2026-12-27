@@ -2,140 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-26T18:35:58.762Z",
-  "displayTime": "2026/12/27 02:35:58",
-  "jingcaiCount": 11,
+  "syncedAt": "2026-12-27T09:10:30.056Z",
+  "displayTime": "2026/12/27 17:10:30",
+  "jingcaiCount": 8,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1420586",
-      "matchNum": "周六017",
-      "matchDate": "2026-12-27",
-      "kickoffTime": "04:00",
-      "kickoffAt": "2026-12-26T20:00:00.000Z",
-      "league": "英超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "纽卡斯尔",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "曼城",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 1.7,
-          "1": 3.75,
-          "3": 3.52
-        },
-        "RQSPF": {
-          "0": 3.12,
-          "1": 3.63,
-          "3": 1.84,
-          "handicap": 1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1450864",
-      "matchNum": "周日001",
-      "matchDate": "2026-12-27",
-      "kickoffTime": "15:00",
-      "kickoffAt": "2026-12-27T07:00:00.000Z",
-      "league": "澳超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "墨尔本城",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "奥克兰FC",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 3.73,
-          "1": 3.3,
-          "3": 1.76
-        },
-        "RQSPF": {
-          "0": 1.77,
-          "1": 3.45,
-          "3": 3.52,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1450968",
-      "matchNum": "周日002",
-      "matchDate": "2026-12-27",
-      "kickoffTime": "17:00",
-      "kickoffAt": "2026-12-27T09:00:00.000Z",
-      "league": "澳超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "阿德莱德",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "中央海岸",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 3.55,
-          "1": 3.92,
-          "3": 1.66
-        },
-        "RQSPF": {
-          "0": 1.89,
-          "1": 3.76,
-          "3": 2.9,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1420563",
       "matchNum": "周日003",
@@ -158,14 +29,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.48,
-          "1": 4.1,
-          "3": 4.55
+          "0": 1.46,
+          "1": 3.85,
+          "3": 5.15
         },
         "RQSPF": {
-          "0": 2.48,
-          "1": 3.55,
-          "3": 2.2,
+          "0": 2.63,
+          "1": 3.1,
+          "3": 2.29,
           "handicap": 1
         }
       },
@@ -201,14 +72,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.95,
-          "1": 3.25,
-          "3": 1.73
+          "0": 4.35,
+          "1": 2.9,
+          "3": 1.77
         },
         "RQSPF": {
-          "0": 1.8,
-          "1": 3.35,
-          "3": 3.5,
+          "0": 1.78,
+          "1": 3.02,
+          "3": 4.05,
           "handicap": -1
         }
       },
@@ -244,14 +115,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.15,
-          "1": 3.35,
-          "3": 1.91
+          "0": 3.22,
+          "1": 3.4,
+          "3": 1.87
         },
         "RQSPF": {
-          "0": 1.66,
-          "1": 3.7,
-          "3": 3.75,
+          "0": 1.7,
+          "1": 3.56,
+          "3": 3.7,
           "handicap": -1
         }
       },
@@ -287,14 +158,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.28,
-          "1": 4.65,
-          "3": 7
+          "0": 1.21,
+          "1": 5.2,
+          "3": 8.3
         },
         "RQSPF": {
-          "0": 1.94,
-          "1": 3.55,
-          "3": 2.92,
+          "0": 2.01,
+          "1": 2.99,
+          "3": 3.25,
           "handicap": 1
         }
       },
@@ -330,14 +201,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 4.1,
-          "1": 3.55,
-          "3": 1.63
+          "0": 3.88,
+          "1": 3.53,
+          "3": 1.67
         },
         "RQSPF": {
-          "0": 1.93,
+          "0": 1.91,
           "1": 3.4,
-          "3": 3.06,
+          "3": 3.11,
           "handicap": -1
         }
       },
@@ -378,9 +249,9 @@ window.SPORTS_LIVE = {
           "3": 5.2
         },
         "RQSPF": {
-          "0": 2.6,
-          "1": 3.3,
-          "3": 2.22,
+          "0": 2.62,
+          "1": 3.2,
+          "3": 2.25,
           "handicap": 1
         }
       },
@@ -417,8 +288,8 @@ window.SPORTS_LIVE = {
       "odds": {
         "SPF": {
           "0": 3.55,
-          "1": 3.1,
-          "3": 1.87
+          "1": 3.02,
+          "3": 1.9
         },
         "RQSPF": {
           "0": 1.68,
@@ -459,9 +330,9 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "RQSPF": {
-          "0": 2.87,
-          "1": 4.15,
-          "3": 1.82,
+          "0": 2.9,
+          "1": 4,
+          "3": 1.84,
           "handicap": -2
         }
       },
