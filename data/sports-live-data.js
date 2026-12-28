@@ -2,97 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-27T18:41:01.909Z",
-  "displayTime": "2026/12/28 02:41:01",
-  "jingcaiCount": 5,
+  "syncedAt": "2026-12-28T10:05:58.261Z",
+  "displayTime": "2026/12/28 18:05:58",
+  "jingcaiCount": 4,
   "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1420567",
-      "matchNum": "周日006",
-      "matchDate": "2026-12-28",
-      "kickoffTime": "03:00",
-      "kickoffAt": "2026-12-27T19:00:00.000Z",
-      "league": "英超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "水晶宫",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "阿森纳",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 1.24,
-          "1": 4.7,
-          "3": 8.3
-        },
-        "RQSPF": {
-          "0": 2.07,
-          "1": 2.95,
-          "3": 3.15,
-          "handicap": 1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
-    {
-      "id": "LIVE_1450921",
-      "matchNum": "周一001",
-      "matchDate": "2026-12-28",
-      "kickoffTime": "16:00",
-      "kickoffAt": "2026-12-28T08:00:00.000Z",
-      "league": "澳超",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "悉尼FC",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "麦克阿瑟FC",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 3.88,
-          "1": 3.53,
-          "3": 1.67
-        },
-        "RQSPF": {
-          "0": 1.91,
-          "1": 3.4,
-          "3": 3.11,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1438273",
       "matchNum": "周一002",
@@ -115,14 +29,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.47,
-          "1": 3.75,
-          "3": 5.2
+          "0": 1.5,
+          "1": 3.46,
+          "3": 5.45
         },
         "RQSPF": {
-          "0": 2.62,
-          "1": 3.2,
-          "3": 2.25,
+          "0": 2.96,
+          "1": 2.88,
+          "3": 2.2,
           "handicap": 1
         }
       },
@@ -158,14 +72,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.65,
-          "1": 2.95,
-          "3": 1.9
+          "0": 3.8,
+          "1": 2.77,
+          "3": 1.94
         },
         "RQSPF": {
-          "0": 1.68,
-          "1": 3.4,
-          "3": 4,
+          "0": 1.62,
+          "1": 3.45,
+          "3": 4.3,
           "handicap": -1
         }
       },
@@ -201,8 +115,8 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "RQSPF": {
-          "0": 2.9,
-          "1": 4,
+          "0": 3.27,
+          "1": 3.45,
           "3": 1.84,
           "handicap": -2
         }
@@ -212,6 +126,49 @@ window.SPORTS_LIVE = {
         "teamStatistics": "unavailable",
         "salesStatus": "unverified",
         "quotedMarkets": [
+          "RQSPF"
+        ]
+      }
+    },
+    {
+      "id": "LIVE_1450935",
+      "matchNum": "周二001",
+      "matchDate": "2026-12-29",
+      "kickoffTime": "16:45",
+      "kickoffAt": "2026-12-29T08:45:00.000Z",
+      "league": "澳超",
+      "leagueColor": "#3b82f6",
+      "status": "来源快照，销售状态未核验",
+      "homeTeam": {
+        "name": "墨胜利",
+        "rank": null,
+        "recentResults": []
+      },
+      "awayTeam": {
+        "name": "惠灵顿",
+        "rank": null,
+        "recentResults": []
+      },
+      "h2h": [],
+      "odds": {
+        "SPF": {
+          "0": 2.95,
+          "1": 3.3,
+          "3": 2.01
+        },
+        "RQSPF": {
+          "0": 1.57,
+          "1": 3.8,
+          "3": 4.17,
+          "handicap": -1
+        }
+      },
+      "dataQuality": {
+        "source": "trade.500.com/jczq/",
+        "teamStatistics": "unavailable",
+        "salesStatus": "unverified",
+        "quotedMarkets": [
+          "SPF",
           "RQSPF"
         ]
       }
