@@ -2,54 +2,11 @@ window.SPORTS_LIVE = {
   "schemaVersion": 2,
   "dataKind": "source-snapshot",
   "salesStatus": "unverified",
-  "syncedAt": "2026-12-29T09:50:42.864Z",
-  "displayTime": "2026/12/29 17:50:42",
-  "jingcaiCount": 23,
-  "sfcCount": 14,
+  "syncedAt": "2026-12-29T18:12:03.223Z",
+  "displayTime": "2026/12/30 02:12:03",
+  "jingcaiCount": 22,
+  "sfcCount": 0,
   "jingcai": [
-    {
-      "id": "LIVE_1426336",
-      "matchNum": "周二002",
-      "matchDate": "2026-12-30",
-      "kickoffTime": "02:00",
-      "kickoffAt": "2026-12-29T18:00:00.000Z",
-      "league": "英冠",
-      "leagueColor": "#3b82f6",
-      "status": "来源快照，销售状态未核验",
-      "homeTeam": {
-        "name": "雷克斯",
-        "rank": null,
-        "recentResults": []
-      },
-      "awayTeam": {
-        "name": "布莱克本",
-        "rank": null,
-        "recentResults": []
-      },
-      "h2h": [],
-      "odds": {
-        "SPF": {
-          "0": 4.8,
-          "1": 3.35,
-          "3": 1.58
-        },
-        "RQSPF": {
-          "0": 2.03,
-          "1": 3.08,
-          "3": 3.1,
-          "handicap": -1
-        }
-      },
-      "dataQuality": {
-        "source": "trade.500.com/jczq/",
-        "teamStatistics": "unavailable",
-        "salesStatus": "unverified",
-        "quotedMarkets": [
-          "SPF",
-          "RQSPF"
-        ]
-      }
-    },
     {
       "id": "LIVE_1438265",
       "matchNum": "周二003",
@@ -72,14 +29,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.23,
-          "1": 2.92,
-          "3": 2.88
+          "0": 2.2,
+          "1": 2.89,
+          "3": 2.95
         },
         "RQSPF": {
-          "0": 5.1,
+          "0": 4.9,
           "1": 3.74,
-          "3": 1.48,
+          "3": 1.5,
           "handicap": 1
         }
       },
@@ -115,14 +72,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.69,
-          "1": 3.15,
-          "3": 4.35
+          "0": 1.74,
+          "1": 3.05,
+          "3": 4.22
         },
         "RQSPF": {
-          "0": 3.43,
-          "1": 3.25,
-          "3": 1.85,
+          "0": 3.48,
+          "1": 3.41,
+          "3": 1.79,
           "handicap": 1
         }
       },
@@ -158,9 +115,9 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.04,
-          "1": 3.1,
-          "3": 2.05
+          "0": 3.22,
+          "1": 3.04,
+          "3": 2
         },
         "RQSPF": {
           "0": 1.58,
@@ -206,9 +163,9 @@ window.SPORTS_LIVE = {
           "3": 1.24
         },
         "RQSPF": {
-          "0": 3.18,
-          "1": 3.8,
-          "3": 1.78,
+          "0": 3.05,
+          "1": 3.54,
+          "3": 1.89,
           "handicap": -1
         }
       },
@@ -244,13 +201,13 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 5.55,
-          "1": 4.1,
-          "3": 1.4
+          "0": 5.75,
+          "1": 4.25,
+          "3": 1.37
         },
         "RQSPF": {
-          "0": 2.46,
-          "1": 3.2,
+          "0": 2.55,
+          "1": 3.06,
           "3": 2.38,
           "handicap": -1
         }
@@ -287,14 +244,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.3,
+          "0": 3.6,
           "1": 3.2,
-          "3": 1.91
+          "3": 1.82
         },
         "RQSPF": {
-          "0": 1.67,
-          "1": 3.65,
-          "3": 3.75,
+          "0": 1.73,
+          "1": 3.45,
+          "3": 3.68,
           "handicap": -1
         }
       },
@@ -331,12 +288,12 @@ window.SPORTS_LIVE = {
       "odds": {
         "SPF": {
           "0": 1.95,
-          "1": 3.06,
+          "1": 3.05,
           "3": 3.35
         },
         "RQSPF": {
-          "0": 4.1,
-          "1": 3.5,
+          "0": 4.2,
+          "1": 3.43,
           "3": 1.64,
           "handicap": 1
         }
@@ -373,13 +330,13 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2,
-          "1": 3.1,
-          "3": 3.16
+          "0": 1.95,
+          "1": 3.15,
+          "3": 3.23
         },
         "RQSPF": {
-          "0": 4.3,
-          "1": 3.5,
+          "0": 4.2,
+          "1": 3.57,
           "3": 1.61,
           "handicap": 1
         }
@@ -416,14 +373,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.82,
-          "1": 3.1,
-          "3": 1.8
+          "0": 4.1,
+          "1": 3.25,
+          "3": 1.7
         },
         "RQSPF": {
-          "0": 1.73,
-          "1": 3.35,
-          "3": 3.8,
+          "0": 1.83,
+          "1": 3.18,
+          "3": 3.6,
           "handicap": -1
         }
       },
@@ -459,14 +416,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.42,
-          "1": 4,
-          "3": 5.4
+          "0": 1.46,
+          "1": 3.95,
+          "3": 5
         },
         "RQSPF": {
-          "0": 2.35,
-          "1": 3.43,
-          "3": 2.37,
+          "0": 2.55,
+          "1": 3.32,
+          "3": 2.24,
           "handicap": 1
         }
       },
@@ -502,14 +459,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.42,
-          "1": 3.87,
-          "3": 1.7
+          "0": 3.48,
+          "1": 3.95,
+          "3": 1.67
         },
         "RQSPF": {
-          "0": 1.86,
-          "1": 3.72,
-          "3": 3,
+          "0": 1.87,
+          "1": 3.62,
+          "3": 3.05,
           "handicap": -1
         }
       },
@@ -545,14 +502,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.4,
-          "1": 4.22,
-          "3": 5.3
+          "0": 1.41,
+          "1": 4.3,
+          "3": 5.05
         },
         "RQSPF": {
-          "0": 2.4,
-          "1": 3.27,
-          "3": 2.4,
+          "0": 2.44,
+          "1": 3.3,
+          "3": 2.35,
           "handicap": 1
         }
       },
@@ -588,14 +545,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.37,
-          "1": 3.15,
+          "0": 2.47,
+          "1": 2.99,
           "3": 2.5
         },
         "RQSPF": {
-          "0": 4.95,
-          "1": 4.3,
-          "3": 1.42,
+          "0": 5.2,
+          "1": 4.5,
+          "3": 1.38,
           "handicap": 1
         }
       },
@@ -631,14 +588,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 4.4,
-          "1": 3.6,
-          "3": 1.58
+          "0": 4.9,
+          "1": 3.45,
+          "3": 1.55
         },
         "RQSPF": {
-          "0": 2.05,
-          "1": 3.32,
-          "3": 2.85,
+          "0": 2.1,
+          "1": 3.12,
+          "3": 2.92,
           "handicap": -1
         }
       },
@@ -846,14 +803,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 3.22,
-          "1": 3.25,
-          "3": 1.92
+          "0": 3.28,
+          "1": 3.3,
+          "3": 1.88
         },
         "RQSPF": {
-          "0": 1.65,
-          "1": 3.6,
-          "3": 3.92,
+          "0": 1.68,
+          "1": 3.55,
+          "3": 3.81,
           "handicap": -1
         }
       },
@@ -889,14 +846,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.35,
-          "1": 4.15,
-          "3": 6.35
+          "0": 1.34,
+          "1": 4.2,
+          "3": 6.45
         },
         "RQSPF": {
-          "0": 2.19,
-          "1": 3.35,
-          "3": 2.6,
+          "0": 2.14,
+          "1": 3.4,
+          "3": 2.65,
           "handicap": 1
         }
       },
@@ -932,14 +889,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 2.17,
-          "1": 3.68,
-          "3": 2.46
+          "0": 2.24,
+          "1": 3.62,
+          "3": 2.4
         },
         "RQSPF": {
-          "0": 4.3,
-          "1": 4.2,
-          "3": 1.5,
+          "0": 4.4,
+          "1": 4.25,
+          "3": 1.48,
           "handicap": 1
         }
       },
@@ -975,14 +932,14 @@ window.SPORTS_LIVE = {
       "h2h": [],
       "odds": {
         "SPF": {
-          "0": 1.46,
-          "1": 4.05,
-          "3": 4.85
+          "0": 1.44,
+          "1": 4.1,
+          "3": 4.97
         },
         "RQSPF": {
-          "0": 2.42,
+          "0": 2.36,
           "1": 3.5,
-          "3": 2.28,
+          "3": 2.33,
           "handicap": 1
         }
       },
@@ -997,255 +954,16 @@ window.SPORTS_LIVE = {
       }
     }
   ],
-  "sfc": [
-    {
-      "matchIdx": 1,
-      "home": "赫尔城",
-      "away": "利兹联",
-      "league": "未知",
-      "odds": {
-        "0": 1.69,
-        "1": 3.15,
-        "3": 4.35
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 2,
-      "home": "埃弗顿",
-      "away": "曼彻斯特城",
-      "league": "未知",
-      "odds": {
-        "0": 1.4,
-        "1": 4.22,
-        "3": 5.3
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 3,
-      "home": "考文垂",
-      "away": "布伦特",
-      "league": "未知",
-      "odds": {
-        "0": 1.59,
-        "1": 3.75,
-        "3": 4.1
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 4,
-      "home": "水晶宫",
-      "away": "伯恩茅",
-      "league": "未知",
-      "odds": {
-        "0": 1.78,
-        "1": 3.45,
-        "3": 3.5
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 5,
-      "home": "富勒姆",
-      "away": "阿森纳",
-      "league": "未知",
-      "odds": {
-        "0": 1.35,
-        "1": 4.15,
-        "3": 6.35
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 6,
-      "home": "曼联",
-      "away": "桑德兰",
-      "league": "未知",
-      "odds": {
-        "0": 5.4,
-        "1": 4.1,
-        "3": 1.41
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 7,
-      "home": "纽卡斯",
-      "away": "诺丁汉",
-      "league": "未知",
-      "odds": {
-        "0": 3.22,
-        "1": 3.25,
-        "3": 1.92
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 8,
-      "home": "维拉",
-      "away": "利物浦",
-      "league": "未知",
-      "odds": {
-        "0": 2.17,
-        "1": 3.68,
-        "3": 2.46
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 9,
-      "home": "伊普斯",
-      "away": "切尔西",
-      "league": "未知",
-      "odds": {
-        "0": 1.46,
-        "1": 4.05,
-        "3": 4.85
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 10,
-      "home": "斯旺西",
-      "away": "巡游者",
-      "league": "未知",
-      "odds": {
-        "0": 3.3,
-        "1": 3.2,
-        "3": 1.91
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 11,
-      "home": "沃特福",
-      "away": "伍尔弗",
-      "league": "未知",
-      "odds": {
-        "0": 1.42,
-        "1": 4,
-        "3": 5.4
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 12,
-      "home": "米德尔",
-      "away": "博尔顿",
-      "league": "未知",
-      "odds": {
-        "0": 7.3,
-        "1": 5.1,
-        "3": 1.24
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 13,
-      "home": "伯明翰",
-      "away": "加的夫",
-      "league": "未知",
-      "odds": {
-        "0": 3.42,
-        "1": 3.87,
-        "3": 1.7
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    },
-    {
-      "matchIdx": 14,
-      "home": "南安普",
-      "away": "西汉姆联",
-      "league": "未知",
-      "odds": {
-        "0": 2.37,
-        "1": 3.15,
-        "3": 2.5
-      },
-      "dataQuality": {
-        "source": "trade.500.com/sfc/",
-        "kickoff": "unavailable",
-        "issue": "unavailable",
-        "salesStatus": "unverified"
-      }
-    }
-  ],
+  "sfc": [],
   "sourceStatus": {
-    "status": "ok",
+    "status": "partial",
     "jingcai": {
       "status": "ok",
       "error": null
     },
     "sfc": {
-      "status": "ok",
-      "error": null
+      "status": "failed",
+      "error": "Invalid SFC fixture 1"
     },
     "markets": {
       "jingcai": {
@@ -1253,13 +971,13 @@ window.SPORTS_LIVE = {
         "error": null
       },
       "sfc": {
-        "status": "ok",
-        "error": null
+        "status": "failed",
+        "error": "Invalid SFC fixture 1"
       }
     }
   },
   "sourceErrors": {
     "jingcai": null,
-    "sfc": null
+    "sfc": "Invalid SFC fixture 1"
   }
 };
