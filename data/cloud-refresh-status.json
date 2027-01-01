@@ -1,38 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:59:55.379Z",
+  "generatedAt": "2027-01-01T18:23:21.511Z",
   "status": "degraded",
   "steps": [
     {
       "id": "sports",
-      "status": "degraded",
-      "sourceStatus": {
-        "status": "partial",
-        "jingcai": {
-          "status": "ok",
-          "error": null
-        },
-        "sfc": {
-          "status": "failed",
-          "error": "Invalid SFC fixture 4"
-        },
-        "markets": {
-          "jingcai": {
-            "status": "ok",
-            "error": null
-          },
-          "sfc": {
-            "status": "failed",
-            "error": "Invalid SFC fixture 4"
-          }
-        }
-      },
-      "sourceErrors": {
-        "jingcai": null,
-        "sfc": "Invalid SFC fixture 4"
-      },
-      "jingcaiCount": 40,
-      "sfcCount": 0
+      "status": "failed",
+      "error": "All sports sources failed: Request timed out: https://trade.500.com/jczq/"
     },
     {
       "id": "numbers",
